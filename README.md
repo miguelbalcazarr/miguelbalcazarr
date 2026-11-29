@@ -1,6 +1,6 @@
 # Hola, soy Miguel Balcazar 👋
 
-Ingeniero de datos en Lima, Perú. Diseño y construyo plataformas lakehouse sobre **Azure Databricks** y **Azure Data Factory**: ingesta, pipelines declarativos y modelado de datos para analítica.
+Ingeniero de datos en Lima, Perú. Diseño y construyo plataformas lakehouse sobre Azure Databricks y Azure Data Factory: ingesta, pipelines declarativos y modelado de datos para analítica.
 
 <!-- PRELIMINAR: completar trayectoria y sectores con el export de LinkedIn -->
 
