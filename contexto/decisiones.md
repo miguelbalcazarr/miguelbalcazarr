@@ -2,8 +2,8 @@
 
 ## D01 — Nombre del repositorio
 
-- **Elegido:** renombrar `github-perfil` a `miguelbalcazarr` y hacerlo público (2026-11-28). GitHub solo muestra el README en el perfil si el repo se llama exactamente igual que el usuario (`miguelbalcazarr/miguelbalcazarr`). El remoto actual es `miguelbalcazarr/github-perfil`, que no se mostrará.
-- **Opciones:** renombrar este repo a `miguelbalcazarr`, o usar este como borrador y copiar el README al repo especial.
+- **Elegido:** renombrar `github-perfil` a `miguelbalcazarr` y hacerlo público (2026-11-28). GitHub solo muestra el README en el perfil si el repo se llama exactamente igual que el usuario (`miguelbalcazarr/miguelbalcazarr`).
+- **Descartado:** mantener `github-perfil` como borrador y copiar a un repo nuevo (duplica contenido).
 - **Efecto colateral:** `contexto/` queda público; no debe contener nada confidencial.
 - **Vigente:** Sí
 
